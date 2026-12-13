@@ -1,6 +1,6 @@
 {
-  "version": "5.19",
-  "download_url": "https://muse.ai/files/843025222230845/2699689787155377/10f0709062crau8vild95pt7/Treino-Segunda-a-Sexta.apk",
+  "version": "5.20",
+  "download_url": "",
   "parts": [
     "https://raw.githubusercontent.com/clebesson/MEU-TREINO/main/apk/parte-00.b64",
     "https://raw.githubusercontent.com/clebesson/MEU-TREINO/main/apk/parte-01.b64",
@@ -22,8 +22,9 @@
     "https://raw.githubusercontent.com/clebesson/MEU-TREINO/main/apk/parte-17.b64",
     "https://raw.githubusercontent.com/clebesson/MEU-TREINO/main/apk/parte-18.b64",
     "https://raw.githubusercontent.com/clebesson/MEU-TREINO/main/apk/parte-19.b64",
-    "https://raw.githubusercontent.com/clebesson/MEU-TREINO/main/apk/parte-20.b64"
+    "https://raw.githubusercontent.com/clebesson/MEU-TREINO/main/apk/parte-20.b64",
+    "https://raw.githubusercontent.com/clebesson/MEU-TREINO/main/apk/parte-21.b64"
   ],
-  "sha256": "3917889d004bd8aa260bb23c2911dbc54e830e4897e19a944cee9914509e453a",
-  "notes": "Atualização pelo GitHub, sem perder seus dados."
+  "sha256": "e4eb7897ecefde701224a254725cac7521296e581116630a94a7aad866b898c7",
+  "notes": "Exercícios conferidos: nomes e desenhos corrigidos, supino reto com pegada normal e biblioteca só na busca."
 }
