@@ -4,9 +4,9 @@ Aplicativo Android de treino: monte seus dias, acompanhe cargas, água e aliment
 
 ## Baixar e instalar (primeira vez)
 
-**[⬇️ Baixar o aplicativo (versão atual)](https://github.com/clebesson/MEU-TREINO/releases/download/atual/Meu-treino-pessoal.apk)**
+**[⬇️ Baixar o aplicativo (versão atual)](https://cdn.jsdelivr.net/gh/clebesson/MEU-TREINO@main/instalar.html)**
 
-1. Toque no link acima no celular Android e baixe o arquivo `Meu-treino-pessoal.apk`.
+1. Toque no link acima no celular Android, depois em **Baixar o aplicativo**, e baixe o arquivo `Meu-treino-pessoal.apk`.
 2. Abra o arquivo baixado. Se o Android perguntar, permita instalar aplicativos desta fonte (navegador/arquivos) — é o aviso normal para aplicativo fora da Play Store.
 3. Toque em **Instalar** e depois em **Abrir**.
 4. Na primeira abertura, entre com o Google para salvar no seu Drive (e restaurar um backup, se já tiver) ou toque em **Continuar sem conta** e use só neste aparelho.

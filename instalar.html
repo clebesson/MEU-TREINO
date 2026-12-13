@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baixar Meu treino pessoal</title>
+<style>
+  body{margin:0;min-height:100dvh;display:flex;align-items:center;justify-content:center;padding:24px 18px;box-sizing:border-box;
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#faf7f2;
+    background:radial-gradient(560px 340px at 85% -60px,rgba(249,115,22,.25),transparent 65%),linear-gradient(180deg,#171512,#121110 340px)}
+  .card{width:100%;max-width:420px;background:#1e1c19;border:1px solid #2b2722;border-radius:28px;
+    padding:34px 26px 26px;box-shadow:0 10px 28px rgba(0,0,0,.38);text-align:center;box-sizing:border-box}
+  .icon{width:76px;height:76px;margin:0 auto 18px;border-radius:24px;display:flex;align-items:center;justify-content:center;
+    background:linear-gradient(135deg,#f97316,#ea580c);color:#fff;box-shadow:0 14px 30px rgba(249,115,22,.35)}
+  .icon svg{width:42px;height:42px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
+  h1{margin:0;font-size:30px;line-height:1.12;font-weight:900;letter-spacing:-.02em}
+  p{margin:14px 0 0;color:#b8aea1;font-size:15px;line-height:1.55}
+  button{width:100%;margin-top:26px;padding:16px;border:none;border-radius:16px;font-size:16px;font-weight:900;cursor:pointer;
+    background:linear-gradient(135deg,#f97316,#ea580c);color:#fff;box-shadow:0 10px 22px rgba(249,115,22,.35)}
+  button:disabled{opacity:.55}
+  #status{margin-top:14px;color:#b8aea1;font-size:13.5px;line-height:1.5;min-height:20px}
+  ol{text-align:left;color:#b8aea1;font-size:14px;line-height:1.6;margin:18px 0 0;padding-left:20px}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6.5 6.5v11M3.5 9v6M17.5 6.5v11M20.5 9v6M6.5 12h11"/></svg></div>
+  <h1>Meu treino pessoal</h1>
+  <p>Baixe a versão atual do aplicativo Android, direto do GitHub.</p>
+  <button id="baixar">⬇️ Baixar o aplicativo</button>
+  <div id="status" role="status"></div>
+  <ol>
+    <li>Toque em baixar e abra o arquivo <b>Meu-treino-pessoal.apk</b>.</li>
+    <li>Se o Android perguntar, permita instalar aplicativos desta fonte.</li>
+    <li>Toque em <b>Instalar</b>, depois em <b>Abrir</b>.</li>
+    <li>Entre com o Google ou continue sem conta.</li>
+  </ol>
+</div>
+<script>
+var BASE="https://raw.githubusercontent.com/clebesson/MEU-TREINO/main/";
+var btn=document.getElementById("baixar"),statusEl=document.getElementById("status");
+function b64ToBytes(text){
+  var bin=atob(text.replace(/\s+/g,"")),bytes=new Uint8Array(bin.length);
+  for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+  return bytes;
+}
+btn.onclick=async function(){
+  btn.disabled=true;
+  try{
+    statusEl.textContent="Buscando a versão atual…";
+    var info=await (await fetch(BASE+"version.json",{cache:"no-store"})).json();
+    var chunks=[],total=0;
+    for(var i=0;i<info.parts.length;i++){
+      statusEl.textContent="Baixando a v"+info.version+"… "+Math.round(i/info.parts.length*100)+"%";
+      var part=await (await fetch(info.parts[i],{cache:"no-store"})).text();
+      var bytes=b64ToBytes(part);chunks.push(bytes);total+=bytes.length;
+    }
+    var apk=new Uint8Array(total),off=0;
+    chunks.forEach(function(c){apk.set(c,off);off+=c.length;});
+    if(window.crypto&&crypto.subtle&&info.sha256){
+      var digest=await crypto.subtle.digest("SHA-256",apk);
+      var hex=[].map.call(new Uint8Array(digest),function(b){return b.toString(16).padStart(2,"0");}).join("");
+      if(hex!==info.sha256)throw new Error("conferência");
+    }
+    var url=URL.createObjectURL(new Blob([apk],{type:"application/vnd.android.package-archive"}));
+    var a=document.createElement("a");a.href=url;a.download="Meu-treino-pessoal.apk";
+    document.body.appendChild(a);a.click();a.remove();
+    setTimeout(function(){URL.revokeObjectURL(url);},60000);
+    statusEl.textContent="Download da v"+info.version+" iniciado. Abra o arquivo baixado para instalar.";
+  }catch(e){
+    statusEl.textContent="Não foi possível baixar agora. Confira a internet e tente de novo.";
+  }
+  btn.disabled=false;
+};
+</script>
+</body>
+</html>
