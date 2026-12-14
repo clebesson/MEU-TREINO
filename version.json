@@ -1,5 +1,5 @@
 {
-  "version": "5.22",
+  "version": "5.23",
   "download_url": "",
   "parts": [
     "https://raw.githubusercontent.com/clebesson/MEU-TREINO/main/apk/parte-00.b64",
@@ -25,6 +25,6 @@
     "https://raw.githubusercontent.com/clebesson/MEU-TREINO/main/apk/parte-20.b64",
     "https://raw.githubusercontent.com/clebesson/MEU-TREINO/main/apk/parte-21.b64"
   ],
-  "sha256": "114e4242d3574325505a0677e12cbe7cc5adb85b5c14af7f515bd3b4a6dc7723",
-  "notes": "Tela de boas-vindas com Entrar com Google ou continuar sem conta."
+  "sha256": "226f8f6d2f1608ee17b2ac67915ef6653adb07bffc8e4676abd99e24793ac4fc",
+  "notes": "Recordes pessoais, tipos de série com RPE, superset, última carga visível, montador de treino e sugestões prontas."
 }
