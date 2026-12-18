@@ -1,5 +1,5 @@
 {
-  "version": "5.26",
+  "version": "5.27",
   "download_url": "",
   "parts": [
     "https://raw.githubusercontent.com/clebesson/MEU-TREINO/main/apk/parte-00.b64",
@@ -23,14 +23,8 @@
     "https://raw.githubusercontent.com/clebesson/MEU-TREINO/main/apk/parte-18.b64",
     "https://raw.githubusercontent.com/clebesson/MEU-TREINO/main/apk/parte-19.b64",
     "https://raw.githubusercontent.com/clebesson/MEU-TREINO/main/apk/parte-20.b64",
-    "https://raw.githubusercontent.com/clebesson/MEU-TREINO/main/apk/parte-21.b64",
-    "https://raw.githubusercontent.com/clebesson/MEU-TREINO/main/apk/parte-22.b64",
-    "https://raw.githubusercontent.com/clebesson/MEU-TREINO/main/apk/parte-23.b64",
-    "https://raw.githubusercontent.com/clebesson/MEU-TREINO/main/apk/parte-24.b64",
-    "https://raw.githubusercontent.com/clebesson/MEU-TREINO/main/apk/parte-25.b64",
-    "https://raw.githubusercontent.com/clebesson/MEU-TREINO/main/apk/parte-26.b64",
-    "https://raw.githubusercontent.com/clebesson/MEU-TREINO/main/apk/parte-27.b64"
+    "https://raw.githubusercontent.com/clebesson/MEU-TREINO/main/apk/parte-21.b64"
   ],
-  "sha256": "d1b5f26f31fd7a76915666d24a3d7af618c26bf25bbbe25e13544e517c44c597",
-  "notes": "Demonstrações em vídeo fluido preto e branco em 14 exercícios (segunda completa, puxada aberta, remada unilateral, remada curvada, rosca W, pulldown, rosca martelo, agachamento livre e leg press) e nomes de exercícios conferidos/corrigidos. Atualização pelo GitHub, sem perder seus dados."
+  "sha256": "e1951e7a308792caf987a45cc0f8d741fdced7cfaf2e89cb2643c81914e75d65",
+  "notes": "Voltou para a versão anterior, sem os vídeos novos. Atualização pelo GitHub, sem perder seus dados."
 }
