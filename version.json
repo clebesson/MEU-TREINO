@@ -1,5 +1,5 @@
 {
-  "version": "5.28",
+  "version": "5.29",
   "download_url": "",
   "parts": [
     "https://raw.githubusercontent.com/clebesson/MEU-TREINO/main/apk/parte-00.b64",
@@ -25,6 +25,6 @@
     "https://raw.githubusercontent.com/clebesson/MEU-TREINO/main/apk/parte-20.b64",
     "https://raw.githubusercontent.com/clebesson/MEU-TREINO/main/apk/parte-21.b64"
   ],
-  "sha256": "73e4c55dc24573e3ccd30cb6e80474ede9602ae001c862277b4dd94dec1a53e7",
+  "sha256": "6167715f6eb363a328ea9beef533fa6419ea820c0783da13455318588d239a8e",
   "notes": "Atualização pelo GitHub, sem perder seus dados."
 }
